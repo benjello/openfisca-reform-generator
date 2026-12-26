@@ -3,10 +3,11 @@ name = "openfisca-nc-reform-generator"
 version = "0.1.0"
 description = "Application Shiny Python pour générer des réformes paramétriques OpenFisca pour la Nouvelle Calédonie"
 authors = [{ name = "Mahdi Ben Jelloul", email = "mahdi.benjelloul@gmail.com" }]
-requires-python = ">=3.9,<3.12"
+requires-python = ">=3.11,<3.12"
 dependencies = [
     "openfisca-core",
-    "openfisca-survey-manager>=3.1.0",
+    "OpenFisca-Data-Manager>=7.7,<8",
+    "OpenFisca-Policy>=7.2,<8",
     "ipython>=8.18.1",
     "shiny>=1.0.0",
     "slugify>=0.0.1",
